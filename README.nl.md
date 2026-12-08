@@ -25,6 +25,18 @@
 
 ---
 
+## Arrow op eigen Chromium (nieuw)
+
+De nieuwe Arrow draait op een eigen Chromium-build (159) in plaats van Electron. Alleen voor Macs met Apple-chip, macOS 12 of nieuwer.
+
+1. Download **[Arrow-1.1342.996.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1342.996/Arrow-1.1342.996.dmg)** (of de nieuwste `chromium-v…` bij [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
+2. Open de dmg en sleep **Arrow** naar **Programma's**. Geen beheerrechten op deze Mac? Zet Arrow dan in de map *Programma's* in je thuismap, anders kan Arrow zichzelf niet bijwerken.
+3. Open Arrow; het welkomstscherm helpt je op weg.
+
+Daarna werkt Arrow zichzelf bij: hij kijkt elke 6 uur of er een nieuwe versie is (*Instellingen → Updates*). Elke update is door Apple gecontroleerd; Arrow installeert niets anders.
+
+Werkt (nog) niet in deze versie: importeren uit een andere browser, Finder-mappen, dagelijkse back-up, iCloud-sync, vertalen, de 1Password-koppeling en iCloud-wachtwoorden.
+
 ## Wat is Arrow?
 
 Arrow is een browser voor de Mac, gebouwd rond hoe je echt werkt. Werk en privé lopen nooit door elkaar, je vaste sites staan binnen één klik, en tabs ruimen zichzelf op. Onder de motorkap draait Chromium, dezelfde motor als Chrome, dus elke site en elke Chrome-extensie werkt gewoon.
