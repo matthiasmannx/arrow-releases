@@ -25,6 +25,18 @@
 
 ---
 
+## Arrow on its own Chromium (new)
+
+The new Arrow runs on its own Chromium build (159) instead of Electron. Apple silicon Macs only, macOS 12 or later.
+
+1. Download **[Arrow-1.1342.996.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1342.996/Arrow-1.1342.996.dmg)** (or the newest `chromium-v…` under [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
+2. Open the dmg and drag **Arrow** to **Applications**. No admin rights on this Mac? Put Arrow in the *Applications* folder in your home folder instead, otherwise Arrow cannot update itself.
+3. Open Arrow; the welcome screen gets you going.
+
+After that Arrow updates itself: it checks every 6 hours (*Settings → Updates*). Every update is notarised by Apple; Arrow installs nothing else.
+
+Not (yet) in this version: importing from another browser, Finder folders, daily backup, iCloud sync, translate, the 1Password link and iCloud passwords.
+
 ## What is Arrow?
 
 Arrow is a browser for the Mac, built around how you actually work. Work and personal never mix, your go-to sites are one click away, and tabs tidy themselves up. Under the hood runs Chromium, the same engine as Chrome, so every site and every Chrome extension just works.
