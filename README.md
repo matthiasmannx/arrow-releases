@@ -29,7 +29,7 @@
 
 The new Arrow runs on its own Chromium build (159) instead of Electron. Apple silicon Macs only, macOS 12 or later.
 
-1. Download **[Arrow-1.1342.996.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1342.996/Arrow-1.1342.996.dmg)** (or the newest `chromium-v…` under [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
+1. Download **[Arrow-1.1344.697.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1344.697/Arrow-1.1344.697.dmg)** (or the newest `chromium-v…` under [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
 2. Open the dmg and drag **Arrow** to **Applications**. No admin rights on this Mac? Put Arrow in the *Applications* folder in your home folder instead, otherwise Arrow cannot update itself.
 3. Open Arrow; the welcome screen gets you going.
 
