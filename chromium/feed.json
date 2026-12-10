@@ -1,16 +1,16 @@
 {
- "version": "1.1.0",
- "build": "1.1342.996",
+ "version": "1.2.0",
+ "build": "1.1344.697",
  "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1342.996/Arrow-1.1342.996.zip",
- "sha256": "49b2e68c0374742f707ed717c0b17b755de9988dace7f03f510b456e3b45ab7f",
- "size": 197921498,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1344.697/Arrow-1.1344.697.zip",
+ "sha256": "42a5033d1f2af0a5cc534331c20ff9c6980badd685755cee61d030bd75d64d6f",
+ "size": 197921682,
  "notes": [
-  "Nieuwe apps-balk onder de adresbalk: klik op + en kies WhatsApp, WhatsApp Business, Telegram, Spotify, Teams, Slack, Messenger of Discord. Arrow zet alles meteen goed en vertelt hoe je inlogt.",
-  "Apps blijven op de achtergrond geladen en tonen het aantal ongelezen berichten.",
-  "WhatsApp en WhatsApp Business zijn tegelijk ingelogd: Business krijgt vanzelf een eigen login. Dat geldt ook voor elke tweede app van dezelfde site. Je geeft zo’n account een naam (bijv. Werk of Privé), die je in de balk en het menu terugziet.",
-  "Elke andere site maak je een app via + › Deze tab als app, of rechtsklik op een favoriet › App."
+  "Arrow kijkt elke 6 uur of er een nieuwe versie is en installeert die bij de volgende start, of meteen met Herstarten en bijwerken in Instellingen › Updates.",
+  "Elke update is ondertekend en door Apple gecontroleerd; iets anders installeert Arrow niet.",
+  "Nieuwere Chromium (159 in plaats van 158), met beveiligingsfixes.",
+  "Opgelost: Instellingen openen met ⌘, sloot het venster als er maar één tab open was."
  ],
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "minMacOS": "12.0"
 }
