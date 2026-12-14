@@ -1,12 +1,13 @@
 {
- "version": "1.2.1",
- "build": "1.1348.721",
+ "version": "1.2.2",
+ "build": "1.1348.1245",
  "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1348.721/Arrow-1.1348.721.zip",
- "sha256": "48ffad16480309e24faff20b6bfd68848d0722fb3aee18093422c826366e0d3d",
- "size": 197922011,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1348.1245/Arrow-1.1348.1245.zip",
+ "sha256": "47d24dc474286265772b16bced14b5d271f4443679c7f16179ab3d4aeeb49f8f",
+ "size": 197936964,
  "notes": [
-  "Opgelost: een link in een app met eigen login (bijv. WhatsApp Business) opende een lege tab in plaats van de link."
+  "Kom je van de oude Arrow (0.31)? Bij de eerste start neemt Arrow alles in één keer over: spaces, profielen, favorieten, vastgezette tabs, notities, instellingen, geschiedenis, logins, wachtwoorden en extensies.",
+  "Je oude Arrow blijft onaangeroerd; zeg je eerst Niet nu, dan kan het later via Importeren… in de zijbalk."
  ],
  "date": "2026-12-14",
  "minMacOS": "12.0"
