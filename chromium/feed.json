@@ -1,16 +1,13 @@
 {
- "version": "1.2.0",
- "build": "1.1344.697",
+ "version": "1.2.1",
+ "build": "1.1348.721",
  "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1344.697/Arrow-1.1344.697.zip",
- "sha256": "42a5033d1f2af0a5cc534331c20ff9c6980badd685755cee61d030bd75d64d6f",
- "size": 197921682,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1348.721/Arrow-1.1348.721.zip",
+ "sha256": "48ffad16480309e24faff20b6bfd68848d0722fb3aee18093422c826366e0d3d",
+ "size": 197922011,
  "notes": [
-  "Arrow kijkt elke 6 uur of er een nieuwe versie is en installeert die bij de volgende start, of meteen met Herstarten en bijwerken in Instellingen › Updates.",
-  "Elke update is ondertekend en door Apple gecontroleerd; iets anders installeert Arrow niet.",
-  "Nieuwere Chromium (159 in plaats van 158), met beveiligingsfixes.",
-  "Opgelost: Instellingen openen met ⌘, sloot het venster als er maar één tab open was."
+  "Opgelost: een link in een app met eigen login (bijv. WhatsApp Business) opende een lege tab in plaats van de link."
  ],
- "date": "2026-12-10",
+ "date": "2026-12-14",
  "minMacOS": "12.0"
 }
