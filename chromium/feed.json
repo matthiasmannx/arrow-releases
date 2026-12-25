@@ -1,14 +1,16 @@
 {
- "version": "1.2.2",
- "build": "1.1348.1245",
+ "version": "1.3.0",
+ "build": "1.1359.800",
  "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1348.1245/Arrow-1.1348.1245.zip",
- "sha256": "47d24dc474286265772b16bced14b5d271f4443679c7f16179ab3d4aeeb49f8f",
- "size": 197936964,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1359.800/Arrow-1.1359.800.zip",
+ "sha256": "edfe0cd711d7a3aca5b1afaf115200da218f58535a14141a11d818989cac3a41",
+ "size": 197978734,
  "notes": [
-  "Kom je van de oude Arrow (0.31)? Bij de eerste start neemt Arrow alles in één keer over: spaces, profielen, favorieten, vastgezette tabs, notities, instellingen, geschiedenis, logins, wachtwoorden en extensies.",
-  "Je oude Arrow blijft onaangeroerd; zeg je eerst Niet nu, dan kan het later via Importeren… in de zijbalk."
+  "Apps met een eigen login (zoals WhatsApp Business) hebben nu dezelfde extensies als je space, zoals 1Password; een bestaande app kan het ook via rechtsklik › App › Extensies van de space overnemen",
+  "Een link die een nieuwe tab opent, ook vanuit Peek, staat meteen in de zijbalk en de adresbalk: je hoeft de tab niet meer zelf aan te klikken",
+  "Scrollen wacht niet meer op de zoom met ⌘ + scrollwiel; zoomen werkt zoals eerst",
+  "Arrow is er nu ook in het Engels: de taal volgt die van macOS"
  ],
- "date": "2026-12-14",
+ "date": "2026-12-25",
  "minMacOS": "12.0"
 }
