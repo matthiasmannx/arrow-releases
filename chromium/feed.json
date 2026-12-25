@@ -1,15 +1,15 @@
 {
- "version": "1.3.0",
- "build": "1.1359.800",
+ "version": "1.3.1",
+ "build": "1.1359.928",
  "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1359.800/Arrow-1.1359.800.zip",
- "sha256": "edfe0cd711d7a3aca5b1afaf115200da218f58535a14141a11d818989cac3a41",
- "size": 197978734,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1359.928/Arrow-1.1359.928.zip",
+ "sha256": "872f20283b2585ed3a451eddba442197fab07374aae9a6952e9c7effd1e4e81a",
+ "size": 197985350,
  "notes": [
-  "Apps met een eigen login (zoals WhatsApp Business) hebben nu dezelfde extensies als je space, zoals 1Password; een bestaande app kan het ook via rechtsklik › App › Extensies van de space overnemen",
-  "Een link die een nieuwe tab opent, ook vanuit Peek, staat meteen in de zijbalk en de adresbalk: je hoeft de tab niet meer zelf aan te klikken",
-  "Scrollen wacht niet meer op de zoom met ⌘ + scrollwiel; zoomen werkt zoals eerst",
-  "Arrow is er nu ook in het Engels: de taal volgt die van macOS"
+  "Sleep een tab uit de zijbalk naar de pagina: laat hem los op de linker- of rechterhelft en hij staat daar in split view",
+  "Rechtsklik op de tab die je open hebt › Split view met: kies uit je recente tabs welke ernaast komt",
+  "Een split view staat in de zijbalk als één rij met beide tabs naast elkaar, elk met een eigen kruisje",
+  "Bovenin elke helft van een split view staat een knop Sluiten (beweeg de muis naar de bovenrand): die pagina gaat dicht en de andere vult het venster weer"
  ],
  "date": "2026-12-25",
  "minMacOS": "12.0"
