@@ -29,7 +29,7 @@
 
 De nieuwe Arrow draait op een eigen Chromium-build (159) in plaats van Electron. Alleen voor Macs met Apple-chip, macOS 12 of nieuwer.
 
-1. Download **[Arrow-1.1362.903.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.903/Arrow-1.1362.903.dmg)** (of de nieuwste `chromium-v…` bij [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
+1. Download **[Arrow-1.1362.1041.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.1041/Arrow-1.1362.1041.dmg)** (of de nieuwste `chromium-v…` bij [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
 2. Open de dmg en sleep **Arrow** naar **Programma's**. Geen beheerrechten op deze Mac? Zet Arrow dan in de map *Programma's* in je thuismap, anders kan Arrow zichzelf niet bijwerken.
 3. Open Arrow; het welkomstscherm helpt je op weg en neemt mee wat je kiest uit je oude browser: bladwijzers, geschiedenis, logins, wachtwoorden en extensies, uit onder andere Chrome, Edge, Brave, Opera, Vivaldi en Arc. Uit Firefox en Safari gaat een deel mee.
 
