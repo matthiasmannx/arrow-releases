@@ -29,13 +29,15 @@
 
 The new Arrow runs on its own Chromium build (159) instead of Electron. Apple silicon Macs only, macOS 12 or later.
 
-1. Download **[Arrow-1.1344.697.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1344.697/Arrow-1.1344.697.dmg)** (or the newest `chromium-v…` under [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
+1. Download **[Arrow-1.1362.698.dmg](https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.698/Arrow-1.1362.698.dmg)** (or the newest `chromium-v…` under [Releases](https://github.com/matthiasmannx/arrow-releases/releases?q=chromium&expanded=true)).
 2. Open the dmg and drag **Arrow** to **Applications**. No admin rights on this Mac? Put Arrow in the *Applications* folder in your home folder instead, otherwise Arrow cannot update itself.
-3. Open Arrow; the welcome screen gets you going.
+3. Open Arrow; the welcome screen gets you going and brings along what you pick from your old browser: bookmarks, history, logins, passwords and extensions, from Chrome, Edge, Brave, Opera, Vivaldi, Arc and others. Firefox and Safari come along in part.
+
+You can also import later: *Settings → Import from another browser*. If macOS asks for access to "… Safe Storage" in your keychain, choose **Allow**. If Arrow cannot read a browser, turn Arrow on under *System Settings → Privacy & Security → Full Disk Access* and restart Arrow.
 
 After that Arrow updates itself: it checks every 6 hours (*Settings → Updates*). Every update is notarised by Apple; Arrow installs nothing else.
 
-Not (yet) in this version: importing from another browser, Finder folders, daily backup, iCloud sync, translate, the 1Password link and iCloud passwords.
+Importing, Finder folders, daily backup and iCloud sync work from macOS 13.5, translation from macOS 26. Not (yet) in this version: the 1Password link and iCloud passwords.
 
 ## What is Arrow?
 
