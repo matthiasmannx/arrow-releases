@@ -1,14 +1,17 @@
 {
- "version": "1.3.3",
- "build": "1.1362.903",
+ "version": "1.4.0",
+ "build": "1.1362.1041",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.903/Arrow-1.1362.903.zip",
- "sha256": "6b319e0c88a6b2accb4ce677f321f09e5a7cc457ad51aefcc646e2ffa4268d64",
- "size": 237732022,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.1041/Arrow-1.1362.1041.zip",
+ "sha256": "8c0b0d1ebff9e0d1aa79399e44496c0909dc0af1dd11c65c508f43979bb51c70",
+ "size": 237739577,
  "notes": [
-  "Een nieuwe map op het hoogste niveau maak je nu overal in de zijbalk: rechtsklik op de naam van de space, op een map of vastgezette tab, of op een leeg stuk",
-  "⌥⌘J opent nu de console van de ontwikkelaarstools, net als in Chrome",
-  "Nieuwere Chromium (159.0.8154.113), met de laatste beveiligingsfixes"
+  "⌘N opent nu een volledig Arrow-venster, met een eigen zijbalk en een eigen space. Je begint op een lege pagina en kiest onderin de space",
+  "Klik je op een tab die in een ander venster open is, dan verhuist die naar het venster waar je zit, zonder opnieuw te laden",
+  "Sluit je Arrow af, dan komen al je vensters terug, elk met zijn eigen space en open tabs",
+  "Sluit je een venster, dan blijven de tabs van vandaag in de zijbalk staan. ⌘W in een leeg tweede venster sluit dat venster",
+  "⌘S verbergt alleen de zijbalk van het venster waar je in zit",
+  "Over Arrow: de tekst over updates klopt weer"
  ],
  "date": "2026-12-28",
  "minMacOS": "12.0"
