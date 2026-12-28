@@ -1,16 +1,14 @@
 {
- "version": "1.3.2",
- "build": "1.1362.698",
- "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.698/Arrow-1.1362.698.zip",
- "sha256": "7ecb974051e3d602ef03fa90c45beb1cb68a41e84cafc058777a1c333ffb7c7a",
- "size": 237610129,
+ "version": "1.3.3",
+ "build": "1.1362.903",
+ "chromium": "159.0.8154.113",
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.903/Arrow-1.1362.903.zip",
+ "sha256": "6b319e0c88a6b2accb4ce677f321f09e5a7cc457ad51aefcc646e2ffa4268d64",
+ "size": 237732022,
  "notes": [
-  "In het welkomstscherm kies je meteen na je naam wat je meeneemt uit je oude browser: bladwijzers, geschiedenis, logins, wachtwoorden en extensies. Je standaardbrowser staat al aangevinkt",
-  "Heb je meer profielen in die browser, dan kies je welke je wilt: elk profiel krijgt een eigen space met eigen logins",
-  "Importeren uit een andere browser werkt nu op elke Mac: Arrow heeft alles wat daarvoor nodig is zelf aan boord. Dat geldt ook voor Finder-mappen in de zijbalk, back-ups, sync via iCloud en vertalen",
-  "Importeren in een nieuwe space neemt nu ook je geschiedenis, logins, wachtwoorden en extensies mee; eerst kwamen alleen de bladwijzers over",
-  "Kan Arrow niet bij je andere browsers kijken, dan staat dat er nu bij in plaats van een lege lijst"
+  "Een nieuwe map op het hoogste niveau maak je nu overal in de zijbalk: rechtsklik op de naam van de space, op een map of vastgezette tab, of op een leeg stuk",
+  "⌥⌘J opent nu de console van de ontwikkelaarstools, net als in Chrome",
+  "Nieuwere Chromium (159.0.8154.113), met de laatste beveiligingsfixes"
  ],
  "date": "2026-12-28",
  "minMacOS": "12.0"
