@@ -1,16 +1,17 @@
 {
- "version": "1.3.1",
- "build": "1.1359.928",
+ "version": "1.3.2",
+ "build": "1.1362.698",
  "chromium": "159.0.8154.59",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1359.928/Arrow-1.1359.928.zip",
- "sha256": "872f20283b2585ed3a451eddba442197fab07374aae9a6952e9c7effd1e4e81a",
- "size": 197985350,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.698/Arrow-1.1362.698.zip",
+ "sha256": "7ecb974051e3d602ef03fa90c45beb1cb68a41e84cafc058777a1c333ffb7c7a",
+ "size": 237610129,
  "notes": [
-  "Sleep een tab uit de zijbalk naar de pagina: laat hem los op de linker- of rechterhelft en hij staat daar in split view",
-  "Rechtsklik op de tab die je open hebt › Split view met: kies uit je recente tabs welke ernaast komt",
-  "Een split view staat in de zijbalk als één rij met beide tabs naast elkaar, elk met een eigen kruisje",
-  "Bovenin elke helft van een split view staat een knop Sluiten (beweeg de muis naar de bovenrand): die pagina gaat dicht en de andere vult het venster weer"
+  "In het welkomstscherm kies je meteen na je naam wat je meeneemt uit je oude browser: bladwijzers, geschiedenis, logins, wachtwoorden en extensies. Je standaardbrowser staat al aangevinkt",
+  "Heb je meer profielen in die browser, dan kies je welke je wilt: elk profiel krijgt een eigen space met eigen logins",
+  "Importeren uit een andere browser werkt nu op elke Mac: Arrow heeft alles wat daarvoor nodig is zelf aan boord. Dat geldt ook voor Finder-mappen in de zijbalk, back-ups, sync via iCloud en vertalen",
+  "Importeren in een nieuwe space neemt nu ook je geschiedenis, logins, wachtwoorden en extensies mee; eerst kwamen alleen de bladwijzers over",
+  "Kan Arrow niet bij je andere browsers kijken, dan staat dat er nu bij in plaats van een lege lijst"
  ],
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "minMacOS": "12.0"
 }
