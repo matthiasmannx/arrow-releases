@@ -1,18 +1,13 @@
 {
- "version": "1.4.0",
- "build": "1.1362.1041",
+ "version": "1.4.1",
+ "build": "1.1363.667",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1362.1041/Arrow-1.1362.1041.zip",
- "sha256": "8c0b0d1ebff9e0d1aa79399e44496c0909dc0af1dd11c65c508f43979bb51c70",
- "size": 237739577,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1363.667/Arrow-1.1363.667.zip",
+ "sha256": "5d10b924b3a107b91dd84fda5c6ed7380ca4d31bbb12ebc089a18109ee0221bb",
+ "size": 237761301,
  "notes": [
-  "⌘N opent nu een volledig Arrow-venster, met een eigen zijbalk en een eigen space. Je begint op een lege pagina en kiest onderin de space",
-  "Klik je op een tab die in een ander venster open is, dan verhuist die naar het venster waar je zit, zonder opnieuw te laden",
-  "Sluit je Arrow af, dan komen al je vensters terug, elk met zijn eigen space en open tabs",
-  "Sluit je een venster, dan blijven de tabs van vandaag in de zijbalk staan. ⌘W in een leeg tweede venster sluit dat venster",
-  "⌘S verbergt alleen de zijbalk van het venster waar je in zit",
-  "Over Arrow: de tekst over updates klopt weer"
+  "Sleep het icoon van een space onderin de zijbalk naar links of rechts om de volgorde te veranderen. ⌃1–9 volgt de nieuwe volgorde"
  ],
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "minMacOS": "12.0"
 }
