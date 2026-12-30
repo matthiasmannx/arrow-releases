@@ -1,13 +1,12 @@
 {
- "version": "1.4.3",
- "build": "1.1364.760",
+ "version": "1.4.4",
+ "build": "1.1364.822",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.760/Arrow-1.1364.760.zip",
- "sha256": "19d882eaae1de39873b434b1f7fcf64a858776e8a3460e236d7b6d52981af4e4",
- "size": 237759713,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.822/Arrow-1.1364.822.zip",
+ "sha256": "b60b2b1f828836b9a5e97693de3361f9d714d9b193f2505862d67593ba8d367b",
+ "size": 237762940,
  "notes": [
-  "\"Lijst wissen\" en \"Uit lijst\" werken nu ook voor downloads uit spaces met een eigen profiel, en er schuiven geen oudere downloads meer na. De bestanden zelf blijven staan",
-  "Lange lijsten in zwevende panelen (downloads, menu's, ⌘T) hebben nu de scrollbalk van Arrow, zonder witte rand"
+  "Een bestand of map kiezen op een site werkt nu ook in Peek. Eerst gebeurde er niets als je op een uploadknop klikte"
  ],
  "date": "2026-12-30",
  "minMacOS": "12.0"
