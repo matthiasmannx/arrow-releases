@@ -1,13 +1,13 @@
 {
- "version": "1.4.2",
- "build": "1.1364.747",
+ "version": "1.4.3",
+ "build": "1.1364.760",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.747/Arrow-1.1364.747.zip",
- "sha256": "03ce1b2dcd2d86e5c06f0a1d4990e07baa3f2b66c77507d750b27f2c42f83767",
- "size": 237757906,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.760/Arrow-1.1364.760.zip",
+ "sha256": "19d882eaae1de39873b434b1f7fcf64a858776e8a3460e236d7b6d52981af4e4",
+ "size": 237759713,
  "notes": [
-  "Stelt een site een vraag terwijl je hem in Peek bekijkt (bijvoorbeeld \"Weet je het zeker?\"), dan zie je die nu en kun je antwoorden. Eerst gebeurde er niets en telde het als Annuleren",
-  "Sluit je een tab, dan ga je terug naar de pagina waar je daarvoor was. Eerst kwam je vaak bij je laatste favoriet uit"
+  "\"Lijst wissen\" en \"Uit lijst\" werken nu ook voor downloads uit spaces met een eigen profiel, en er schuiven geen oudere downloads meer na. De bestanden zelf blijven staan",
+  "Lange lijsten in zwevende panelen (downloads, menu's, ⌘T) hebben nu de scrollbalk van Arrow, zonder witte rand"
  ],
  "date": "2026-12-30",
  "minMacOS": "12.0"
