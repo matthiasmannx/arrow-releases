@@ -1,12 +1,14 @@
 {
- "version": "1.4.4",
- "build": "1.1364.822",
+ "version": "1.4.5",
+ "build": "1.1364.834",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.822/Arrow-1.1364.822.zip",
- "sha256": "b60b2b1f828836b9a5e97693de3361f9d714d9b193f2505862d67593ba8d367b",
- "size": 237762940,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.834/Arrow-1.1364.834.zip",
+ "sha256": "a723b8ba0a49a174f229dd9f500c4f2efc2298a400b8917e826546c915c0bb82",
+ "size": 237764799,
  "notes": [
-  "Een bestand of map kiezen op een site werkt nu ook in Peek. Eerst gebeurde er niets als je op een uploadknop klikte"
+  "Kies je een kleur voor een space (rechtsklik op de space › Kleur), dan geldt die nu bij elk thema. Met Volgt het thema zet je dat weer uit",
+  "Eigen kleur: bij Instellingen › Uiterlijk › Kleur per space kies je per space elke kleur die je wilt",
+  "Het thema Paars heet nu Kleur per space, want dat is wat het doet"
  ],
  "date": "2026-12-30",
  "minMacOS": "12.0"
