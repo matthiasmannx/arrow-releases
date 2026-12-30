@@ -1,14 +1,15 @@
 {
- "version": "1.4.5",
- "build": "1.1364.834",
+ "version": "1.4.6",
+ "build": "1.1364.990",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.834/Arrow-1.1364.834.zip",
- "sha256": "a723b8ba0a49a174f229dd9f500c4f2efc2298a400b8917e826546c915c0bb82",
- "size": 237764799,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.990/Arrow-1.1364.990.zip",
+ "sha256": "c449798c6ae5a08688c14f93d7473a1f0db26e67acc8546ca2d3d83a366dfa01",
+ "size": 237780774,
  "notes": [
-  "Kies je een kleur voor een space (rechtsklik op de space › Kleur), dan geldt die nu bij elk thema. Met Volgt het thema zet je dat weer uit",
-  "Eigen kleur: bij Instellingen › Uiterlijk › Kleur per space kies je per space elke kleur die je wilt",
-  "Het thema Paars heet nu Kleur per space, want dat is wat het doet"
+  "Een privévenster (⇧⌘N) opent nu met een startpagina: je ziet meteen dat je privé zit, en wat er wel en niet wordt bewaard, tegengehouden en doorgelaten",
+  "Typ je in de adresbalk van een privévenster, dan vult Arrow aan en zie je eronder een lijst met sites die je kent, je geschiedenis en zoeksuggesties. Van wat je typt, wordt niets bewaard",
+  "Sites zonder https, sites op je blokkeerlijst en gevaarlijke sites krijgen in een privévenster nu een duidelijke waarschuwing, met een knop om toch door te gaan. Eerst kreeg je alleen een kale foutmelding",
+  "Zoomen in een privévenster bewaart de naam van de site niet meer"
  ],
  "date": "2026-12-30",
  "minMacOS": "12.0"
