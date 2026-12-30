@@ -1,13 +1,14 @@
 {
- "version": "1.4.1",
- "build": "1.1363.667",
+ "version": "1.4.2",
+ "build": "1.1364.747",
  "chromium": "159.0.8154.113",
- "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1363.667/Arrow-1.1363.667.zip",
- "sha256": "5d10b924b3a107b91dd84fda5c6ed7380ca4d31bbb12ebc089a18109ee0221bb",
- "size": 237761301,
+ "url": "https://github.com/matthiasmannx/arrow-releases/releases/download/chromium-v1.1364.747/Arrow-1.1364.747.zip",
+ "sha256": "03ce1b2dcd2d86e5c06f0a1d4990e07baa3f2b66c77507d750b27f2c42f83767",
+ "size": 237757906,
  "notes": [
-  "Sleep het icoon van een space onderin de zijbalk naar links of rechts om de volgorde te veranderen. ⌃1–9 volgt de nieuwe volgorde"
+  "Stelt een site een vraag terwijl je hem in Peek bekijkt (bijvoorbeeld \"Weet je het zeker?\"), dan zie je die nu en kun je antwoorden. Eerst gebeurde er niets en telde het als Annuleren",
+  "Sluit je een tab, dan ga je terug naar de pagina waar je daarvoor was. Eerst kwam je vaak bij je laatste favoriet uit"
  ],
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "minMacOS": "12.0"
 }
